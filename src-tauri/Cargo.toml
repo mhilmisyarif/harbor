@@ -30,7 +30,7 @@ image = { version = "0.25", default-features = false, features = ["png", "jpeg",
 base64 = "0.23"
 reqwest = { version = "0.13", features = ["json"] }
 # Calendar: recurring events (RRULE) with time zones.
-rrule = "0.13"
+rrule = "0.14"
 chrono = "0.4"
 # Clipboard history (text and images).
 arboard = "3"
